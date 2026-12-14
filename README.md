@@ -1,28 +1,28 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?section=header&type=waving&color=0:0f172a,45:1e3a8a,100:06b6d4&height=165&text=ADITYA%20TIWARI&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=Generative%20AI%2C%20Deep%20Learning%20%26%20Full-Stack%20Engineer&descSize=16&descAlignY=63&animation=fadeIn" alt="Aditya Tiwari — Generative AI, Deep Learning & Full-Stack Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?section=header&type=waving&color=0:064e3b,50:059669,100:34d399&height=165&text=ADITYA%20TIWARI&fontSize=44&fontColor=ecfdf5&fontAlignY=38&desc=Generative%20AI%2C%20Deep%20Learning%20%26%20Full-Stack%20Engineer&descSize=16&descAlignY=63&animation=fadeIn" alt="Aditya Tiwari — Generative AI, Deep Learning & Full-Stack Engineer" />
 
 <p>
-  <img src="https://img.shields.io/badge/TechCircuit_National_Finalist-Rank_12_%2F_1,006_Teams_(Top_1.2%25)-0891b2?style=for-the-badge&labelColor=0f172a" alt="TechCircuit Rank 12" />
-  <img src="https://img.shields.io/badge/IJSRT_Journal-First--Author_Published_Researcher-4f46e5?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=0f172a" alt="IJSRT Researcher" />
+  <img src="https://img.shields.io/badge/TechCircuit_National_Finalist-Rank_12_%2F_1,006_Teams_(Top_1.2%25)-059669?style=for-the-badge&labelColor=064e3b" alt="TechCircuit Rank 12" />
+  <img src="https://img.shields.io/badge/IJSRT_Journal-First--Author_Published_Researcher-0d9488?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=064e3b" alt="IJSRT Researcher" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Technocrats_Institute_of_Technology-B.Tech_CSE_(AI)_%E2%80%A2_5th_Sem-1e293b?style=for-the-badge&logo=googlescholar&logoColor=38bdf8&labelColor=0f172a" alt="Technocrats Institute of Technology" />
-  <img src="https://img.shields.io/badge/Location-Bhopal%2C_MP%2C_India-1e293b?style=for-the-badge&logo=googlemaps&logoColor=38bdf8&labelColor=0f172a" alt="Bhopal, MP, India" />
+  <img src="https://img.shields.io/badge/Technocrats_Institute_of_Technology-B.Tech_CSE_(AI)_%E2%80%A2_5th_Sem-0f172a?style=for-the-badge&logo=googlescholar&logoColor=34d399&labelColor=065f46" alt="Technocrats Institute of Technology" />
+  <img src="https://img.shields.io/badge/Location-Bhopal%2C_MP%2C_India-0f172a?style=for-the-badge&logo=googlemaps&logoColor=34d399&labelColor=065f46" alt="Bhopal, MP, India" />
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/aditya-tiwari-4a88ab311/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0284c7?style=for-the-badge&labelColor=0f172a" alt="LinkedIn" /></a>
-  <a href="mailto:aadityatiwari854@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0891b2?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a" alt="Email" /></a>
-  <a href="https://github.com/AdityaIsOnGithub"><img src="https://img.shields.io/badge/GitHub-Follow-4f46e5?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="GitHub" /></a>
-  <a href="https://wecodecoders.in/verify/TCR-FKYH3N"><img src="https://img.shields.io/badge/Verify_TechCircuit_Cert-TCR--FKYH3N-0d9488?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=0f172a" alt="Verify Certificate" /></a>
+  <a href="https://www.linkedin.com/in/aditya-tiwari-4a88ab311/"><img src="https://img.shields.io/badge/LinkedIn-Connect-059669?style=for-the-badge&labelColor=064e3b" alt="LinkedIn" /></a>
+  <a href="mailto:aadityatiwari854@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0d9488?style=for-the-badge&logo=gmail&logoColor=white&labelColor=064e3b" alt="Email" /></a>
+  <a href="https://github.com/AdityaIsOnGithub"><img src="https://img.shields.io/badge/GitHub-Follow-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=064e3b" alt="GitHub" /></a>
+  <a href="https://wecodecoders.in/verify/TCR-FKYH3N"><img src="https://img.shields.io/badge/Verify_TechCircuit_Cert-TCR--FKYH3N-047857?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=064e3b" alt="Verify Certificate" /></a>
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=AdityaIsOnGithub&label=PROFILE+VIEWS&color=0891b2&style=flat-square" alt="Profile Views" />
-  <a href="https://github.com/AdityaIsOnGithub?tab=followers"><img src="https://img.shields.io/github/followers/AdityaIsOnGithub?label=FOLLOWERS&style=flat-square&color=0284c7&logo=github&logoColor=white" alt="Followers" /></a>
-  <a href="https://github.com/AdityaIsOnGithub?tab=repositories"><img src="https://img.shields.io/github/stars/AdityaIsOnGithub?affiliations=OWNER&label=STARS&style=flat-square&color=4f46e5&logo=github&logoColor=white" alt="Stars" /></a>
+  <img src="https://komarev.com/ghpvc/?username=AdityaIsOnGithub&label=PROFILE+VIEWS&color=059669&style=flat-square" alt="Profile Views" />
+  <a href="https://github.com/AdityaIsOnGithub?tab=followers"><img src="https://img.shields.io/github/followers/AdityaIsOnGithub?label=FOLLOWERS&style=flat-square&color=0d9488&logo=github&logoColor=white" alt="Followers" /></a>
+  <a href="https://github.com/AdityaIsOnGithub?tab=repositories"><img src="https://img.shields.io/github/stars/AdityaIsOnGithub?affiliations=OWNER&label=STARS&style=flat-square&color=10b981&logo=github&logoColor=white" alt="Stars" /></a>
 </p>
 
 </div>
@@ -31,13 +31,13 @@
 
 ## ✦ About Me
 
-I am a **3rd-year B.Tech Computer Science & Engineering (Artificial Intelligence)** undergraduate (2024–2028) at **Technocrats Institute of Technology, Bhopal**, specializing in **Generative AI, Deep Learning, and Full-Stack Systems**. I have a proven track record of architecting hybrid **Explainable AI (XAI)** platforms (**Gemini 3 Flash API, React 18**) and low-latency **Computer Vision & NLP** pipelines. As a **First-Author Published Researcher (IJSRT)** and **Top 12 National Hackathon Finalist (Top 1.2%)**, I focus on shipping deterministic, production-ready AI systems.
+I am a **3rd-year B.Tech Computer Science & Engineering (Artificial Intelligence)** undergraduate (2024–2028) at **Technocrats Institute of Technology, Bhopal**, specializing in **Generative AI, Deep Learning, Data Analytics, and Full-Stack Systems**. Currently working as a **Data L1 Intern at Infotact Solutions** and previously an **Artificial Intelligence Intern at SWYNEX Technologies**, I focus on shipping deterministic, low-latency, production-ready AI and web applications.
 
 - 🧠 **Generative & Explainable AI:** Engineering hybrid LLM + rule-engine architectures with **Gemini 3 Flash API, Hugging Face, PyTorch, TensorFlow, and Keras** that eliminate hallucination risks.
-- ⚡ **Low-Latency Vision & NLP Pipelines:** Optimizing lightweight CNNs (`<150ms` local inference) and transformer-based sentiment pipelines with **Scikit-learn** and **Pandas**.
-- 💻 **Full-Stack & API Engineering:** Building responsive single-page applications (**React 18, Tailwind CSS**) and high-concurrency **FastAPI** microservices fortified with **Pytest** suites.
+- ⚡ **Low-Latency Vision & NLP Pipelines:** Optimizing lightweight CNNs (`<150ms` local inference) and cross-validated transformer sentiment pipelines with **Scikit-learn** and **Pandas**.
+- 💻 **Full-Stack & API Engineering:** Building responsive web interfaces (**React 18, Tailwind CSS**) and high-concurrency **FastAPI** microservices fortified with automated **Pytest** suites.
 
-**Open To:** High-impact **AI/ML Engineering**, **Generative AI**, and **Full-Stack Engineering** roles & internships.
+**Open To:** High-impact **AI/ML Engineering**, **Data & Analytics**, **Generative AI**, and **Full-Stack Engineering** roles & internships.
 
 ---
 
@@ -65,11 +65,11 @@ I am a **3rd-year B.Tech Computer Science & Engineering (Artificial Intelligence
 
 ### Generative AI & Data Ecosystem
 <p>
-  <img src="https://img.shields.io/badge/Gemini_3_Flash_API-0f172a?style=for-the-badge&logo=googlegemini&logoColor=38bdf8" alt="Gemini 3 Flash API" />
-  <img src="https://img.shields.io/badge/Hugging_Face-0f172a?style=for-the-badge&logo=huggingface&logoColor=38bdf8" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/Keras-0f172a?style=for-the-badge&logo=keras&logoColor=38bdf8" alt="Keras" />
-  <img src="https://img.shields.io/badge/Pandas-0f172a?style=for-the-badge&logo=pandas&logoColor=38bdf8" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Snowflake-0f172a?style=for-the-badge&logo=snowflake&logoColor=38bdf8" alt="Snowflake" />
+  <img src="https://img.shields.io/badge/Gemini_3_Flash_API-064e3b?style=for-the-badge&logo=googlegemini&logoColor=34d399" alt="Gemini 3 Flash API" />
+  <img src="https://img.shields.io/badge/Hugging_Face-064e3b?style=for-the-badge&logo=huggingface&logoColor=34d399" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Keras-064e3b?style=for-the-badge&logo=keras&logoColor=34d399" alt="Keras" />
+  <img src="https://img.shields.io/badge/Pandas-064e3b?style=for-the-badge&logo=pandas&logoColor=34d399" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Snowflake-064e3b?style=for-the-badge&logo=snowflake&logoColor=34d399" alt="Snowflake" />
 </p>
 
 </div>
@@ -84,7 +84,7 @@ I am a **3rd-year B.Tech Computer Science & Engineering (Artificial Intelligence
 | **Computer Vision & Deep Learning** | Advanced | Benchmarking sequential Keras/TensorFlow CNN architectures with `<150ms` edge inference latency. |
 | **NLP & Sentiment Analytics** | Advanced | Building PyTorch & Hugging Face classification pipelines with Scikit-learn cross-validation. |
 | **Full-Stack & Microservices** | Advanced | Architecting React 18 + Tailwind CSS SPAs and FastAPI REST backends with automated Pytest unit tests. |
-| **Cloud & Data Infrastructure** | Intermediate | Deploying scalable AI workloads across AWS, Microsoft Azure, and Snowflake. |
+| **Cloud & Data Infrastructure** | Intermediate | Deploying scalable AI and analytics workloads across AWS, Microsoft Azure, and Snowflake. |
 
 ---
 
@@ -97,7 +97,7 @@ A production-grade Single-Page Application (SPA) engineered as Solo Full-Stack E
 
 | Tech Stack | Architecture | Latency | Reliability | Achievement | Links |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| React 18, Tailwind CSS, Gemini 3 Flash API, XAI | Hybrid LLM + In-Browser XAI Rule Engine | `<50ms` Compliance Checks | Zero-Hallucination Deterministic Guardrails | **12th Rank / 1,006 Teams** | [![Repos](https://img.shields.io/badge/View_GitHub-0891b2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdityaIsOnGithub?tab=repositories) [![Verify](https://img.shields.io/badge/Verify_Cert-4f46e5?style=for-the-badge&logo=checkmarx&logoColor=white)](https://wecodecoders.in/verify/TCR-FKYH3N) |
+| React 18, Tailwind CSS, Gemini 3 Flash API, XAI | Hybrid LLM + In-Browser XAI Rule Engine | `<50ms` Compliance Checks | Zero-Hallucination Deterministic Guardrails | **12th Rank / 1,006 Teams** | [![Repos](https://img.shields.io/badge/View_GitHub-059669?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdityaIsOnGithub?tab=repositories) [![Verify](https://img.shields.io/badge/Verify_Cert-0d9488?style=for-the-badge&logo=checkmarx&logoColor=white)](https://wecodecoders.in/verify/TCR-FKYH3N) |
 
 **Engineering Highlights:**
 - Engineered a production-grade React 18 & Tailwind CSS SPA as **Solo Full-Stack Engineer and Team Leader of AFTERIT**.
@@ -113,7 +113,7 @@ An end-to-end agricultural diagnostics pipeline, CLI tool, and first-author rese
 
 | Tech Stack | Inference Latency | Validation | Publication | Impact | Repository |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Python, TensorFlow, Keras, FastAPI, Pytest | `Sub-150ms` Local Tensor Inference | Automated Pytest Suite + Schema Fallbacks | **First-Author (IJSRT Journal)** | Edge Crop Diagnostics | [![View Repo](https://img.shields.io/badge/View_Repo-0891b2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdityaIsOnGithub/SWYNEX-Plant-Disease-Detection) |
+| Python, TensorFlow, Keras, FastAPI, Pytest | `Sub-150ms` Local Tensor Inference | Automated Pytest Suite + Schema Fallbacks | **First-Author (IJSRT Journal)** | Edge Crop Diagnostics | [![View Repo](https://img.shields.io/badge/View_Repo-059669?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdityaIsOnGithub/SWYNEX-Plant-Disease-Detection) |
 
 **Engineering & Research Highlights:**
 - **First-Author Research Publication (IJSRT, Oct 2026):** Led a research group benchmarking sequential Keras CNN architectures and spatial feature extraction across multi-class plant pathology datasets.
@@ -129,33 +129,38 @@ An NLP sentiment classification and workforce risk analysis pipeline built with 
 
 | Tech Stack | Methodology | Input Data | Output | Repository |
 | :--- | :--- | :--- | :--- | :--- |
-| Python, PyTorch, Hugging Face, Scikit-learn | Cross-Validated NLP Classification | Unstructured Workforce Feedback | Actionable Attrition & Risk Indicators | [![View Repo](https://img.shields.io/badge/All_Repos-4f46e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdityaIsOnGithub?tab=repositories) |
+| Python, PyTorch, Hugging Face, Scikit-learn | Cross-Validated NLP Classification | Unstructured Workforce Feedback | Actionable Attrition & Risk Indicators | [![View Repo](https://img.shields.io/badge/View_Repo-0d9488?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdityaIsOnGithub?tab=repositories) |
 
 **Engineering Highlights:**
 - Built an end-to-end NLP sentiment classification pipeline utilizing **PyTorch, Hugging Face transformers, and Scikit-learn cross-validation** to categorize unstructured feedback into actionable organizational risk metrics.
 </details>
 
-<!-- Optional: Uncomment and fill in any newer Nov–Dec 2026 projects below
 <br />
+
 <details>
-<summary><b>🚀 [New Project Name] — [One-Line Impact Summary] (Dec 2026)</b></summary>
+<summary><b>🌐 Personal Developer Portfolio — Interactive AI & Full-Stack Showcase</b></summary>
 <br />
-Brief description, stack, key latency/accuracy metric, and direct GitHub repo link.
+A responsive personal portfolio website highlighting featured AI/ML systems, full-stack projects, research publications, and technical experience.
+
+| Tech Stack | Focus | Purpose | Links |
+| :--- | :--- | :--- | :--- |
+| React 18, Tailwind CSS, JavaScript, HTML5/CSS3 | Responsive UI & Project Showcase | Live Portfolio & Engineering Resume | <!-- Replace link below with your exact portfolio repo & live demo URL --> [![View Repo](https://img.shields.io/badge/View_Portfolio-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdityaIsOnGithub?tab=repositories) |
+
+**Highlights:**
+- Designed and built a clean, responsive personal web portfolio centralizing live project demos, hackathon achievements, and technical credentials.
 </details>
--->
 
 ---
 
 ## ✦ Professional Experience
 
-- **Artificial Intelligence Intern** | **Springer Capital** *(Oct 2026 – Present)*
-  - Collaborating on AI-driven workflow automation, predictive analytics, and intelligent systems engineering.
-- **Data & AI Engineering Intern** | **SWYNEX Technologies** *(Sep 2026 – Oct 2026 | Remote / Bhopal, India)*
+- **Data L2 Intern** | **Infotact Solutions** *(Present | Remote)*
+  - Working on Level 2 data analytics workflows, data cleaning and transformation, exploratory data analysis, and structured insight generation.
+  - Collaborating on end-to-end analytical reporting and real-world business data projects.
+- **Artificial Intelligence Intern** | **SWYNEX Technologies** *(Sep 2026 – Oct 2026 | Remote / Bhopal, India)*
   - Architected an end-to-end agricultural diagnostics pipeline and CLI tool using **Python** and **TensorFlow** for real-time edge environments.
   - Optimized a lightweight **CNN** tailored for low-resource execution, achieving **`sub-150ms` local inference latency** for image tensors.
   - Built a production-ready **FastAPI** microservice with automated **Pytest** unit tests, enforcing schema validation and deterministic fallbacks.
-- **Data Analyst Intern** | **Bluestock Fintech** *(2026)*
-  - Conducted quantitative data analysis, structured financial datasets, and built actionable performance insights.
 
 ---
 
@@ -189,17 +194,17 @@ Brief description, stack, key latency/accuracy metric, and direct GitHub repo li
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=AdityaIsOnGithub&show_icons=true&bg_color=0d1117&title_color=38bdf8&icon_color=06b6d4&text_color=f8fafc&border_color=1e3a8a&border_radius=8" alt="GitHub Stats" width="48%" />
-<img src="https://streak-stats.demolab.com/?user=AdityaIsOnGithub&background=0d1117&ring=06b6d4&fire=38bdf8&currStreakNum=f8fafc&currStreakLabel=38bdf8&sideNums=f8fafc&sideLabels=cbd5e1&dates=94a3b8&stroke=1e293b&border=1e3a8a&border_radius=8" alt="GitHub Streak" width="48%" />
+<img src="https://github-stats-extended.vercel.app/api?username=AdityaIsOnGithub&show_icons=true&bg_color=0d1117&title_color=34d399&icon_color=10b981&text_color=ecfdf5&border_color=065f46&border_radius=8" alt="GitHub Stats" width="48%" />
+<img src="https://streak-stats.demolab.com/?user=AdityaIsOnGithub&background=0d1117&ring=10b981&fire=34d399&currStreakNum=ecfdf5&currStreakLabel=34d399&sideNums=ecfdf5&sideLabels=a7f3d0&dates=6ee7b7&stroke=064e3b&border=065f46&border_radius=8" alt="GitHub Streak" width="48%" />
 
 <br /><br />
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AdityaIsOnGithub&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=f8fafc&border_color=1e3a8a&border_radius=8" alt="Top Languages" width="54%" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AdityaIsOnGithub&layout=compact&bg_color=0d1117&title_color=34d399&text_color=ecfdf5&border_color=065f46&border_radius=8" alt="Top Languages" width="54%" />
 
 <br /><br />
 
 <a href="https://github.com/AdityaIsOnGithub">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AdityaIsOnGithub&bg_color=0d1117&color=38bdf8&line=06b6d4&point=f8fafc&area=true&area_color=1e3a8a&hide_border=false&border_color=1e3a8a" alt="Contribution Activity Graph" width="98%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AdityaIsOnGithub&bg_color=0d1117&color=34d399&line=10b981&point=ecfdf5&area=true&area_color=065f46&hide_border=false&border_color=065f46" alt="Contribution Activity Graph" width="98%" />
 </a>
 
 <br /><br />
@@ -221,19 +226,21 @@ engineer_profile:
   name: "Aditya Tiwari"
   degree: "B.Tech CSE (Artificial Intelligence) — 5th Semester (2024 - 2028)"
   institute: "Technocrats Institute of Technology, Bhopal"
-  current_role: "Artificial Intelligence Intern @ Springer Capital"
+  current_internship: "Data L1 Intern @ Infotact Solutions"
+  previous_internship: "Artificial Intelligence Intern @ SWYNEX Technologies"
   team: "Team Leader @ AFTERIT (12th Rank Nationally @ TechCircuit Hackathon)"
 
-flagship_systems:
+projects:
   - "BrandGuard AI: Autonomous Brand Governance SPA (React 18, Gemini 3 Flash API, <50ms XAI Engine)"
   - "SWYNEX Plant Disease Diagnostics: Sub-150ms Edge CNN + FastAPI Microservice & IJSRT Publication"
-  - "Employee Sentiment Analytics: PyTorch & Hugging Face NLP Pipeline"
+  - "Employee Sentiment Analytics Engine: PyTorch & Hugging Face NLP Pipeline"
+  - "Personal Developer Portfolio: Interactive AI & Full-Stack Showcase"
 
 open_to:
   - "AI / Machine Learning Engineering Roles & Internships"
-  - "Full-Stack Generative AI Systems Architecture"
+  - "Data Analytics & Full-Stack Generative AI Systems"
 ```
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?section=footer&type=waving&color=0:06b6d4,55:1e3a8a,100:0f172a&height=100" alt="Footer Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?section=footer&type=waving&color=0:34d399,50:059669,100:064e3b&height=100" alt="Footer Banner" />
 </div>
