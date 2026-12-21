@@ -110,7 +110,7 @@ An end-to-end agricultural diagnostics pipeline, CLI tool, and first-author rese
 
 | Tech Stack | Inference Latency | Validation | Publication | Impact | Repository |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Python, TensorFlow, Keras, FastAPI, Pytest | `Sub-150ms` Local Tensor Inference | Automated Pytest Suite + Schema Fallbacks | **First-Author (IJSRT Journal)** | Edge Crop Diagnostics | [![View Repo](https://img.shields.io/badge/View_Repo-ea580c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdityaIsOnGithub/SWYNEX-Plant-Disease-Detection) |
+| Python, TensorFlow, Keras, FastAPI, Pytest | `Sub-150ms` Local Tensor Inference | Automated Pytest Suite + Schema Fallbacks | **First-Author (IJSRT Journal)** | Edge Crop Diagnostics | [![View Repo](https://img.shields.io/badge/View_Repo-ea580c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdityaIsOnGithub/plant-disease-detection-cnn) |
 
 **Engineering & Research Highlights:**
 - **First-Author Research Publication (IJSRT, Oct 2026):** Led a research group benchmarking sequential Keras CNN architectures and spatial feature extraction across multi-class plant pathology datasets.
